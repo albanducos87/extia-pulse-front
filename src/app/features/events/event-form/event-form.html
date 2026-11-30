@@ -69,12 +69,16 @@
           }
         </label>
         <label class="field">
-          <span>Fin</span>
+          <span>Fin *</span>
           <input type="datetime-local" formControlName="endDate" />
           @if (showGroupError('endBeforeStart', 'endDate', 'startDate')) {
             <small class="field-error"
               >La date de fin doit être postérieure à la date de début</small
             >
+          } @else if (showError('endDate')) {
+            <small class="field-error">
+              La date de fin est obligatoire
+            </small>
           }
         </label>
       </div>

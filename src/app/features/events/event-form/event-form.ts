@@ -72,7 +72,7 @@ export class EventForm {
       eventTypeId: [null as number | null, Validators.required],
       poleId: [this.auth.currentUser()?.pole?.id ?? null, Validators.required],
       startDate: ['', Validators.required],
-      endDate: [''],
+      endDate: ['', Validators.required],
       locationName: [''],
       address: [''],
       onlineUrl: ['', Validators.pattern(/^https?:\/\/\S+$/)],
