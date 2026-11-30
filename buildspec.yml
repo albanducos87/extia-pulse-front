@@ -14,7 +14,7 @@ phases:
   post_build:
     commands:
       - aws s3 sync dist/extia-pulse-front/browser s3://extia-pulse-front-ca --delete
-      - aws cloudfront create-invalidation --distribution-id E3H2EXYDML4UT9 -- paths "/*"
+      - aws cloudfront create-invalidation --distribution-id E3H2EXYDML4UT9 --paths "/*"
 
 cache:
   paths:
